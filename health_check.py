@@ -58,6 +58,9 @@ def get_uptime():
 def get_cpu_usage():
     return "25%"
 
+def get_os():
+    return "Linux"
+
 server = get_hostname()
 disk_usage = get_disk_usage()
 memory_usage = get_memory_usage()
@@ -71,4 +74,5 @@ print(f"Disk Usage   :\n{disk_usage}")
 print(f"Memory Usage :\n{memory_usage}")
 print(f"Uptime       : {uptime}")
 print(f"CPU Usage    : {get_cpu_usage()}")
+print(f"Operating System : {get_os()}")
 print("Health Check Completed")
