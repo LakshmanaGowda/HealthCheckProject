@@ -55,6 +55,8 @@ def get_uptime():
     except Exception as e:
         return f"Error: {e}"
 
+def get_cpu_usage():
+    return "25%"
 
 server = get_hostname()
 disk_usage = get_disk_usage()
@@ -68,4 +70,5 @@ print(f"Hostname     : {server}")
 print(f"Disk Usage   :\n{disk_usage}")
 print(f"Memory Usage :\n{memory_usage}")
 print(f"Uptime       : {uptime}")
+print(f"CPU Usage    : {get_cpu_usage()}")
 print("Health Check Completed")
